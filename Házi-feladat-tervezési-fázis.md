@@ -23,7 +23,7 @@ A veszélyforrások rendszerezéséhez a STRIDE keretrendszert vesszük alapul, 
 - Információ szivárgás (information disclosure):
   - A támadók hozzáférnek a webszerver és az autentikációs szerver közötti hálózathoz és megpróbálják ellopni a felhasználók jelszavát.
 
-  <u>Biztonsági megoldás:</u> A jelszavak hashelése mind a tárolás, mind a hálózati kommunikáció során.
+  <u>Biztonsági megoldás:</u> A jelszavak hashelve vannak tárolva mind a tárolás, mind a hálózati kommunikáció során.
 
 
 # Design
