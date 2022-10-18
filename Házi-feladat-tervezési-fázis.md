@@ -50,6 +50,26 @@ A rendszer hat komponensből épül fel. Az első komponens az adatbázis, amely
 ## UML szekvencia diagramok
 # Tesztelési tervek
 ## Funkcionális tesztelés
+A tesztelés ezen szakaszában a use-case diagrammon feltüntetett funkcionális követelményeket fogjuk letesztelni manuálisan. Admin oldalról a user management funkcionális ellenőrzése, User oldalról pedig a CAFF fájlkezelés és az ehhez tartozó kommentelési lehetőségek ellenőrzése fog ebbe a tesztcsoportba tartozni. 
 ## Biztonsági tesztelés
+Kódolási konvenciók:
+- Elnevezési konvenciók:  
+Saját, beszédes azonosítók használata, osztály, property, függvénynevek nagybetűvel, változónevek kisbetűvel, lehetőleg camelCase névkonvenciót alkalmazva. 
+- Tördelési konvenciók:  
+Minden fizikai sorba egy logikai sor kerül. A nagyon hosszú logikai sorok tördelése több fizikai sorba, a kód áttekinthetőségét szem előtt tartva. Több azonos típusú változó bevezetése esetén mindegyik külön sorba kerül. Hosszú műveletsorok és több részfeltételből álló összetett feltételek külön sorba tagolása. 
+- Nyelvi konvenciók:  
+Kizárólag angol nyelvű elnevezések használata, kerüljük a nyelvek keveredését az egységesebb forma érdekében. 
+- Kommentelési konvenciók:  
+Ha lehet egysoros, rövid, lényegretörő kommentek alkalmazása. Egyértelműen kikövetkeztethető dolgok kommentelésének kerülése. A kommentek nyelve is lehetőleg angol legyen. 
+- Egyéb kódolási konveniók:  
+A változókat lehetőleg mindig a blokk elején, együtt vezessük be. Deklarálással együtt kezdőértékek beállítása praktikus lehet. Logikai kifejezéseknél teljes zárójelezés használata akkor is, ha a nyelv nem követeli ezt meg. A behúzások mértéke egy tabulátor. A jobb áttekinthetőség érdekében üres sorok beszúrásával tagolható a programkód. 
+
+Statikus tesztelés:
+ 
+A statikus elemzéshez a Sonar által fejlesztett SonarLint eszközt fogjuk használni, amely segítségével fejlesztés közben segítséget kaphatunk az esetleges biztonsági problémák feltérképezéséhez, valamint használatával jól áttekinthető, kódolási konvenciókat figyelembe vevő, könnyen karbantartható kód készíthető. 
+
+Dinamikus tesztelés:
+ 
+A natív parser teszteléséhez a Valgrind eszközt fogjuk felhasználni, amely elsősorban memóriaszivárgás érzékeléshez és teljesítményméréshez nyújt segítséget a komponens tesztelési folyamatában. Kiemelten fontos a tesztelés ezen fázisa, hiszen ez a komponens felel a beérkező fájlok feldolgozásáért, amely potenciálisan a legnagyobb veszélyforrás lehet az alkalmazás használata közben. 
 
 
