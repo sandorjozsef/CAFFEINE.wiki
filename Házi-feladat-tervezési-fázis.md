@@ -18,7 +18,7 @@ A rendszer hat komponensből épül fel. Az első komponens az adatbázis, amely
 * 	**User data modify**: az adminisztrátori joggal rendelkező felhasználók ezen az interfészen keresztül tudják módosítani a rendszerbe már regisztrált felhasználók adatait.
 * 	**User data query**: minden felhasználó a bejelentkezése után ezen az interfészen keresztül tudja lekérni a saját felhasználói adatait. Az adminisztrátori joggal rendelkező felhasználók más felhasználók adataihoz is hozzáférnek, lekérdezhetik azokat is.
 * 	**Comment**: ezen az interfészen keresztül bármilyen felhasználó kommentet adhat hozzá egy adott CAFF fájlhoz. A feltöltött kommentek elmentésre kerülnek a rendszer adatbázisába.
-* 	**CAFF delete**: az adminisztrátori joggal rendelkező felhasználók ezen az interfészen keresztül törölhetik az egyes CAFF fájlokat.
+* 	**CAFF delete**: az adminisztrátori joggal rendelkező felhasználók ezen az interfészen keresztül törölhetik az egyes CAFF fájlokat. A CAFF fájlok törlésekor a hozzátartozó kommentek is törlődnek.
 * 	**CAFF upload**: mindkét szerepkörbe tartozó felhasználók, ezen az interfészen keresztül tölthetnek fel CAFF fájlokat a rendszerbe. A feltöltött CAFF fájlok elmentésre kerülnek a rendszer adatbázisába.
 * 	**CAFF download**: mindkét szerepkörbe tartozó felhasználók, ezen az interfészen keresztül tölthetik le az egyes CAFF fájlokat.
 * 	**CAFF search**: mindkét szerepkörbe tartozó felhasználók, ezen az interfészen keresztül egy szűrési szöveget megadva, kereshetnek a rendszerben eltárolt CAFF fájlok között. A szűrt lekérdezés eredményét továbbá megtekinthetik.
