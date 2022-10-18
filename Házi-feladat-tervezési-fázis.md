@@ -1,5 +1,11 @@
-## A rendszer struktúrája:
-A teszterrendszer hat komponensből épül fel. Az első komponens az adatbázis, amelyben három külön táblában lesznek eltárolva a felhasználói adatok, a CAFF fájlok adatai és a hozzáadott kommentek. Egy második komponens a Logger lesz, ide kerülnek eltárolásra a naplózási üzenetek. A User manager komponens a felhasználók kezelésére alkalmas. A kommentek kezelésére és a CAFF fájlokkal végzett műveletekre is egy-egy külön menedzser komponenst veszünk fel. A Parser komponens végül a CAFF fájlok elemzésére használatos.
+# Követelmények
+## Use case-ek felsorolása
+## Threat, Risk, Vulnerability Analysis
+
+# Design
+## UML komponens diagram
+# A rendszer struktúrája:
+A rendszer hat komponensből épül fel. Az első komponens az adatbázis, amelyben három külön táblában lesznek eltárolva a felhasználói adatok, a CAFF fájlok adatai és a hozzáadott kommentek. Egy második komponens a Logger lesz, ide kerülnek eltárolásra a naplózási üzenetek. A User manager komponens a felhasználók kezelésére alkalmas. A kommentek kezelésére és a CAFF fájlokkal végzett műveletekre is egy-egy külön menedzser komponenst veszünk fel. A Parser komponens végül a CAFF fájlok elemzésére használatos.
 
 
 ![Component Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/Component_diagram.png)
@@ -16,4 +22,10 @@ A teszterrendszer hat komponensből épül fel. Az első komponens az adatbázis
 * 	**CAFF upload**: mindkét szerepkörbe tartozó felhasználók, ezen az interfészen keresztül tölthetnek fel CAFF fájlokat a rendszerbe. A feltöltött CAFF fájlok elmentésre kerülnek a rendszer adatbázisába.
 * 	**CAFF download**: mindkét szerepkörbe tartozó felhasználók, ezen az interfészen keresztül tölthetik le az egyes CAFF fájlokat.
 * 	**CAFF search**: mindkét szerepkörbe tartozó felhasználók, ezen az interfészen keresztül egy szűrési szöveget megadva, kereshetnek a rendszerben eltárolt CAFF fájlok között. A szűrt lekérdezés eredményét továbbá megtekinthetik.
+
+## UML szekvencia diagramok
+# Tesztelési tervek
+## Funkcionális tesztelés
+## Biztonsági tesztelés
+
 
