@@ -50,7 +50,7 @@ A rendszer hat komponensből épül fel. Az első komponens az adatbázis, amely
 ## UML szekvencia diagramok
 # Tesztelési tervek
 ## Funkcionális tesztelés
-A tesztelés ezen szakaszában a use-case diagrammon feltüntetett funkcionális követelményeket fogjuk letesztelni manuálisan. Admin oldalról a user management funkcionális ellenőrzése, User oldalról pedig a CAFF fájlkezelés és az ehhez tartozó kommentelési lehetőségek ellenőrzése fog ebbe a tesztcsoportba tartozni. 
+A tesztelés ezen szakaszában a use-case diagramon feltüntetett funkcionális követelményeket fogjuk letesztelni manuálisan. Admin oldalról a user management funkcionális ellenőrzése, User oldalról pedig a CAFF fájlkezelés és az ehhez tartozó kommentelési lehetőségek ellenőrzése fog ebbe a tesztcsoportba tartozni. 
 ## Biztonsági tesztelés
 Kódolási konvenciók:
 - Elnevezési konvenciók:  
