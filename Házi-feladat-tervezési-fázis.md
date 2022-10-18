@@ -8,7 +8,7 @@
 A rendszer hat komponensből épül fel. Az első komponens az adatbázis, amelyben három külön táblában lesznek eltárolva a felhasználói adatok, a CAFF fájlok adatai és a hozzáadott kommentek. Egy második komponens a Logger lesz, ide kerülnek eltárolásra a naplózási üzenetek. A User manager komponens a felhasználók kezelésére alkalmas. A kommentek kezelésére és a CAFF fájlokkal végzett műveletekre is egy-egy külön menedzser komponenst veszünk fel. A Parser komponens végül a CAFF fájlok elemzésére használatos.
 
 
-![Component Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/Component_diagram.png)
+![Component Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/Component_diagram(2).png)
 <p align="center">A CAFF fájl menedzsment rendszer komponens diagramja UMLsec kiterjesztéssel</p>
 
 
