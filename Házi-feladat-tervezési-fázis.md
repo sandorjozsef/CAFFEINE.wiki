@@ -1,6 +1,8 @@
 ## A rendszer struktúrája:
 A rendszer hat komponensből épül fel. Az első komponens az adatbázis, amelyben három külön táblában lesznek eltárolva a felhasználói adatok, a CAFF fájlok adatai és a hozzáadott kommentek. Egy második komponens a Logger lesz, ide kerülnek eltárolásra a naplózási üzenetek. A User manager komponens a felhasználók kezelésére alkalmas. A kommentek kezelésére és a CAFF fájlokkal végzett műveletekre is egy-egy külön menedzser komponenst veszünk fel. A Parser komponens végül a CAFF fájlok elemzésére használatos.
 
+![Component Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/Component_diagram.png)
+
 A felhasználók számára kilenc interfészt nyújt a rendszerünk:
 * 	Login: a felhasználók, szerepkörtől függetlenül, ezen az interfészen keresztül tudnak egy érvényes felhasználónév-jelszó párossal belépni a rendszerbe.
 * 	Register: ezen az interfészen keresztül lehet a rendszerbe regisztrálni egy új felhasználó névvel.
