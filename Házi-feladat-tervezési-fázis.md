@@ -88,6 +88,21 @@ A rendszer hat komponensből épül fel. Az első komponens az adatbázis, amely
 ![Component Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/loginFail2.png)
 <p align="center">A CAFF fájl menedzsment rendszer komponens diagramja UMLsec kiterjesztéssel</p>
 
+![CAFF Upload Successful](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/caffUploadSuccessful.png)
+<p align="center">Sikeres CAFF feltöltés és mentés</p>
+
+![CAFF Upload Failure](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/caffUploadFailure.png)
+<p align="center">Sikertelen CAFF feltöltés, parsolási hiba</p>
+
+![CAFF Delete Successful](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/caffDelete.png)
+<p align="center">Sikeres CAFF törlése a kommentekkel együtt</p>
+
+![CAFF Comment Successful](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/commentSuccessful.png)
+<p align="center">Létező CAFF kommentelése</p>
+
+![CAFF Comment Failure](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/commentFailure.png)
+<p align="center">Nem létező CAFF kommentelése</p>
+
 # Tesztelési tervek
 ## Funkcionális tesztelés
 A tesztelés ezen szakaszában a use-case diagramon feltüntetett funkcionális követelményeket fogjuk letesztelni manuálisan. Admin oldalról a user management funkcionális ellenőrzése, User oldalról pedig a CAFF fájlkezelés és az ehhez tartozó kommentelési lehetőségek ellenőrzése fog ebbe a tesztcsoportba tartozni. 
