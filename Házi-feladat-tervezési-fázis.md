@@ -1,5 +1,14 @@
 # Követelmények
 ## Use case-ek felsorolása
+
+### Use case diagramok
+
+![User Use case Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/user.png)
+<p align="center">A standard felhasználó által elérhető funkciók</p>
+
+![Admin use case diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/admin.png)
+<p align="center">Az adminisztrátor felhasználó által elérhető funkciók</p>
+
 ## Threat, Risk, Vulnerability Analysis
 A veszélyforrások rendszerezéséhez a STRIDE keretrendszert vesszük alapul, így a következő abuse case-ekkel kell számolni a támadó modell kidolgozása során: 
 - Megszemélyesítés (spoofing): 
