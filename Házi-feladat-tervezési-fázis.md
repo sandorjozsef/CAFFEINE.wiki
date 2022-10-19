@@ -10,6 +10,12 @@
 <p align="center">Az adminisztrátor felhasználó által elérhető funkciók</p>
 
 ## Threat, Risk, Vulnerability Analysis
+
+### Assetek megjelenítése adatfolyam diagramon
+
+![Data flow diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/dataflow.png)
+<p align="center">Az alkalmazás adatfolyam diagramja</p>
+
 A veszélyforrások rendszerezéséhez a STRIDE keretrendszert vesszük alapul, így a következő abuse case-ekkel kell számolni a támadó modell kidolgozása során: 
 - Megszemélyesítés (spoofing): 
   - Egy külső szereplő adminisztrátornak adja ki magát és CAFF fájlokat próbál meg törölni vagy a felhasználók személyes adatainak módosításával próbálkozik.
