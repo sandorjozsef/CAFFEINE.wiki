@@ -1,6 +1,8 @@
 # Követelmények
 ## Use case-ek felsorolása
 
+A duplikáció elkerülése miatt a use case-ek felsorolása a Design/UML Komponens diagram rész alatt található.
+
 ### Use case diagramok
 
 ![User Use case Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/user.png)
@@ -9,12 +11,12 @@
 ![Admin use case diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/admin.png)
 <p align="center">Az adminisztrátor felhasználó által elérhető funkciók</p>
 
-## Threat, Risk, Vulnerability Analysis
-
-### Assetek megjelenítése adatfolyam diagramon
+## Assetek megjelenítése adatfolyam diagramon
 
 ![Data flow diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/dataflow.png)
 <p align="center">Az alkalmazás adatfolyam diagramja</p>
+
+## Threat, Risk, Vulnerability Analysis
 
 A veszélyforrások rendszerezéséhez a STRIDE keretrendszert vesszük alapul, így a következő abuse case-ekkel kell számolni a támadó modell kidolgozása során: 
 - Megszemélyesítés (spoofing): 
@@ -64,14 +66,14 @@ A rendszer hat komponensből épül fel. Az első komponens az adatbázis, amely
 
 ## UML szekvencia diagramok
 
+![Sequence Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/regSuccess.png)
+<p align="center">Sikeres regisztráció</p>
+
 ![Sequence Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/regFail1.png)
 <p align="center">Sikertelen regisztráció: felhasználó már létezik</p>
 
 ![Sequence Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/regFail2.png)
 <p align="center">Sikertelen regisztráció: érvénytelen email vagy jelszó</p>
-
-![Sequence Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/regSuccess.png)
-<p align="center">Sikeres regisztráció</p>
 
 
 ![Sequence Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/downloadSuccess%20(2).png)
@@ -107,7 +109,7 @@ A rendszer hat komponensből épül fel. Az első komponens az adatbázis, amely
 <p align="center">Sikeres CAFF feltöltés és mentés</p>
 
 ![CAFF Upload Failure Sequence](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/caffUploadFailure.png)
-<p align="center">Sikertelen CAFF feltöltés, parsolási hiba</p>
+<p align="center">Sikertelen CAFF feltöltés, parse-olási hiba</p>
 
 ![CAFF Delete Successful Sequence](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/caffDelete.png)
 <p align="center">Sikeres CAFF törlése a kommentekkel együtt</p>
