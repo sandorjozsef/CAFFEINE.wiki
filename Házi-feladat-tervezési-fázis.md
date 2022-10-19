@@ -48,6 +48,46 @@ A rendszer hat komponensből épül fel. Az első komponens az adatbázis, amely
 * 	**CAFF search**: mindkét szerepkörbe tartozó felhasználók, ezen az interfészen keresztül egy szűrési szöveget megadva, kereshetnek a rendszerben eltárolt CAFF fájlok között. A szűrt lekérdezés eredményét továbbá megtekinthetik.
 
 ## UML szekvencia diagramok
+
+![Component Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/regFail1.png)
+<p align="center">A CAFF fájl menedzsment rendszer komponens diagramja UMLsec kiterjesztéssel</p>
+
+![Component Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/regFail2.png)
+<p align="center">A CAFF fájl menedzsment rendszer komponens diagramja UMLsec kiterjesztéssel</p>
+
+![Component Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/regSuccess.png)
+<p align="center">A CAFF fájl menedzsment rendszer komponens diagramja UMLsec kiterjesztéssel</p>
+
+
+![Component Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/downloadSuccess.png)
+<p align="center">A CAFF fájl menedzsment rendszer komponens diagramja UMLsec kiterjesztéssel</p>
+
+![Component Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/downloadFail1.png)
+<p align="center">A CAFF fájl menedzsment rendszer komponens diagramja UMLsec kiterjesztéssel</p>
+
+![Component Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/downloadFail2.png)
+<p align="center">A CAFF fájl menedzsment rendszer komponens diagramja UMLsec kiterjesztéssel</p>
+
+
+![Component Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/searchSuccess.png)
+<p align="center">A CAFF fájl menedzsment rendszer komponens diagramja UMLsec kiterjesztéssel</p>
+
+![Component Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/searchFail1.png)
+<p align="center">A CAFF fájl menedzsment rendszer komponens diagramja UMLsec kiterjesztéssel</p>
+
+![Component Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/searchFail2.png)
+<p align="center">A CAFF fájl menedzsment rendszer komponens diagramja UMLsec kiterjesztéssel</p>
+
+
+![Component Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/login.png)
+<p align="center">A CAFF fájl menedzsment rendszer komponens diagramja UMLsec kiterjesztéssel</p>
+
+![Component Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/loginFail1.png)
+<p align="center">A CAFF fájl menedzsment rendszer komponens diagramja UMLsec kiterjesztéssel</p>
+
+![Component Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/loginFail2.png)
+<p align="center">A CAFF fájl menedzsment rendszer komponens diagramja UMLsec kiterjesztéssel</p>
+
 # Tesztelési tervek
 ## Funkcionális tesztelés
 A tesztelés ezen szakaszában a use-case diagramon feltüntetett funkcionális követelményeket fogjuk letesztelni manuálisan. Admin oldalról a user management funkcionális ellenőrzése, User oldalról pedig a CAFF fájlkezelés és az ehhez tartozó kommentelési lehetőségek ellenőrzése fog ebbe a tesztcsoportba tartozni. 
