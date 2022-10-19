@@ -58,67 +58,67 @@ A rendszer hat komponensből épül fel. Az első komponens az adatbázis, amely
 
 ## UML szekvencia diagramok
 
-![Component Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/regFail1.png)
-<p align="center">A CAFF fájl menedzsment rendszer komponens diagramja UMLsec kiterjesztéssel</p>
+![Sequence Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/regFail1.png)
+<p align="center">Sikertelen regisztráció: felhasználó már létezik</p>
 
-![Component Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/regFail2.png)
-<p align="center">A CAFF fájl menedzsment rendszer komponens diagramja UMLsec kiterjesztéssel</p>
+![Sequence Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/regFail2.png)
+<p align="center">Sikertelen regisztráció: érvénytelen email vagy jelszó</p>
 
-![Component Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/regSuccess.png)
-<p align="center">A CAFF fájl menedzsment rendszer komponens diagramja UMLsec kiterjesztéssel</p>
-
-
-![Component Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/downloadSuccess%20(2).png)
-<p align="center">A CAFF fájl menedzsment rendszer komponens diagramja UMLsec kiterjesztéssel</p>
-
-![Component Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/downloadFail1.png)
-<p align="center">A CAFF fájl menedzsment rendszer komponens diagramja UMLsec kiterjesztéssel</p>
-
-![Component Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/downloadFail2%20(2).png)
-<p align="center">A CAFF fájl menedzsment rendszer komponens diagramja UMLsec kiterjesztéssel</p>
+![Sequence Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/regSuccess.png)
+<p align="center">Sikeres regisztráció</p>
 
 
-![Component Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/searchSuccess.png)
-<p align="center">A CAFF fájl menedzsment rendszer komponens diagramja UMLsec kiterjesztéssel</p>
+![Sequence Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/downloadSuccess%20(2).png)
+<p align="center">Sikeres CAFF letöltés</p>
 
-![Component Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/searchFail1.png)
-<p align="center">A CAFF fájl menedzsment rendszer komponens diagramja UMLsec kiterjesztéssel</p>
+![Sequence Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/downloadFail1.png)
+<p align="center">Sikertelen CAFF letöltés adatbázis hiba miatt</p>
 
-![Component Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/searchFail2.png)
-<p align="center">A CAFF fájl menedzsment rendszer komponens diagramja UMLsec kiterjesztéssel</p>
+![Sequence Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/downloadFail2%20(2).png)
+<p align="center">Sikertelen CAFF letöltés parser hiba miatt</p>
 
 
-![Component Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/loginSuccess.png)
-<p align="center">A CAFF fájl menedzsment rendszer komponens diagramja UMLsec kiterjesztéssel</p>
+![Sequence Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/searchSuccess.png)
+<p align="center">Sikeres CAFF keresés</p>
 
-![Component Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/loginFail1.png)
-<p align="center">A CAFF fájl menedzsment rendszer komponens diagramja UMLsec kiterjesztéssel</p>
+![Sequence Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/searchFail1.png)
+<p align="center">Sikertelen CAFF keresés adatbázis hiba miatt</p>
 
-![Component Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/loginFail2.png)
-<p align="center">A CAFF fájl menedzsment rendszer komponens diagramja UMLsec kiterjesztéssel</p>
+![Sequence Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/searchFail2.png)
+<p align="center">Sikertelen CAFF keresés parser hiba miatt</p>
 
-![CAFF Upload Successful](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/caffUploadSuccessful.png)
+
+![Sequence Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/loginSuccess.png)
+<p align="center">Sikeres felhasználó bejelentkezés</p>
+
+![Sequence Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/loginFail1.png)
+<p align="center">Sikertelen felhasználó bejelentkezés: hibás email vagy jelszó</p>
+
+![Sequence Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/loginFail2.png)
+<p align="center">Sikertelen felhasználó bejelentkezés: invalid 2-factor token</p>
+
+![CAFF Upload Successful Sequence](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/caffUploadSuccessful.png)
 <p align="center">Sikeres CAFF feltöltés és mentés</p>
 
-![CAFF Upload Failure](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/caffUploadFailure.png)
+![CAFF Upload Failure Sequence](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/caffUploadFailure.png)
 <p align="center">Sikertelen CAFF feltöltés, parsolási hiba</p>
 
-![CAFF Delete Successful](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/caffDelete.png)
+![CAFF Delete Successful Sequence](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/caffDelete.png)
 <p align="center">Sikeres CAFF törlése a kommentekkel együtt</p>
 
-![CAFF Comment Successful](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/commentSuccessful.png)
+![CAFF Comment Successful Sequence](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/commentSuccessful.png)
 <p align="center">Létező CAFF kommentelése</p>
 
-![CAFF Comment Failure](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/commentFailure.png)
+![CAFF Comment Failure Sequence](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/commentFailure.png)
 <p align="center">Nem létező CAFF kommentelése</p>
 
-![CAFF Comment Failure](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/modify_user_data_admin.png)
+![CAFF Comment Failure Sequence](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/modify_user_data_admin.png)
 <p align="center">Felhasználói adatok módosítása admin jogosultságokkal</p>
 
-![CAFF Comment Failure](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/modify_user_data_success.png)
+![CAFF Comment Failure Sequence](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/modify_user_data_success.png)
 <p align="center">Saját felhasználói adatok sikeres módosítása</p>
 
-![CAFF Comment Failure](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/modify_user_data_fail.png)
+![CAFF Comment Failure Sequence](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/modify_user_data_fail.png)
 <p align="center">Nem a saját felhasználó adatainak sikertelen módosítása</p>
 
 # Tesztelési tervek
