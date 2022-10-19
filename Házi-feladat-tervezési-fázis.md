@@ -103,6 +103,15 @@ A rendszer hat komponensből épül fel. Az első komponens az adatbázis, amely
 ![CAFF Comment Failure](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/commentFailure.png)
 <p align="center">Nem létező CAFF kommentelése</p>
 
+![CAFF Comment Failure](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/modify_user_data_admin.png)
+<p align="center">Felhasználói adatok módosítása admin jogosultságokkal</p>
+
+![CAFF Comment Failure](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/modify_user_data_success.png)
+<p align="center">Saját felhasználói adatok sikeres módosítása</p>
+
+![CAFF Comment Failure](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/modify_user_data_fail.png)
+<p align="center">Nem a saját felhasználó adatainak sikertelen módosítása</p>
+
 # Tesztelési tervek
 ## Funkcionális tesztelés
 A tesztelés ezen szakaszában a use-case diagramon feltüntetett funkcionális követelményeket fogjuk letesztelni manuálisan. Admin oldalról a user management funkcionális ellenőrzése, User oldalról pedig a CAFF fájlkezelés és az ehhez tartozó kommentelési lehetőségek ellenőrzése fog ebbe a tesztcsoportba tartozni. 
