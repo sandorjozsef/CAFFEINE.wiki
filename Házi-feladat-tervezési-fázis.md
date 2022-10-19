@@ -75,6 +75,23 @@ A rendszer hat komponensből épül fel. Az első komponens az adatbázis, amely
 ![Sequence Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/regFail2.png)
 <p align="center">Sikertelen regisztráció: érvénytelen email vagy jelszó</p>
 
+![Sequence Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/loginSuccess.png)
+<p align="center">Sikeres felhasználó bejelentkezés</p>
+
+![Sequence Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/loginFail1.png)
+<p align="center">Sikertelen felhasználó bejelentkezés: hibás email vagy jelszó</p>
+
+![Sequence Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/loginFail2.png)
+<p align="center">Sikertelen felhasználó bejelentkezés: invalid 2-factor token</p>
+
+![CAFF Comment Failure Sequence](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/modify_user_data_admin.png)
+<p align="center">Felhasználói adatok módosítása admin jogosultságokkal</p>
+
+![CAFF Comment Failure Sequence](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/modify_user_data_success.png)
+<p align="center">Saját felhasználói adatok sikeres módosítása</p>
+
+![CAFF Comment Failure Sequence](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/modify_user_data_fail.png)
+<p align="center">Nem a saját felhasználó adatainak sikertelen módosítása</p>
 
 ![Sequence Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/downloadSuccess%20(2).png)
 <p align="center">Sikeres CAFF letöltés</p>
@@ -95,16 +112,6 @@ A rendszer hat komponensből épül fel. Az első komponens az adatbázis, amely
 ![Sequence Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/searchFail2.png)
 <p align="center">Sikertelen CAFF keresés parser hiba miatt</p>
 
-
-![Sequence Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/loginSuccess.png)
-<p align="center">Sikeres felhasználó bejelentkezés</p>
-
-![Sequence Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/loginFail1.png)
-<p align="center">Sikertelen felhasználó bejelentkezés: hibás email vagy jelszó</p>
-
-![Sequence Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/loginFail2.png)
-<p align="center">Sikertelen felhasználó bejelentkezés: invalid 2-factor token</p>
-
 ![CAFF Upload Successful Sequence](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/caffUploadSuccessful.png)
 <p align="center">Sikeres CAFF feltöltés és mentés</p>
 
@@ -119,15 +126,6 @@ A rendszer hat komponensből épül fel. Az első komponens az adatbázis, amely
 
 ![CAFF Comment Failure Sequence](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/commentFailure.png)
 <p align="center">Nem létező CAFF kommentelése</p>
-
-![CAFF Comment Failure Sequence](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/modify_user_data_admin.png)
-<p align="center">Felhasználói adatok módosítása admin jogosultságokkal</p>
-
-![CAFF Comment Failure Sequence](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/modify_user_data_success.png)
-<p align="center">Saját felhasználói adatok sikeres módosítása</p>
-
-![CAFF Comment Failure Sequence](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/modify_user_data_fail.png)
-<p align="center">Nem a saját felhasználó adatainak sikertelen módosítása</p>
 
 # Tesztelési tervek
 ## Funkcionális tesztelés
