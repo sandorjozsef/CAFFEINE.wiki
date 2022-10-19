@@ -1,6 +1,6 @@
 # Követelmények
 ## Use case-ek felsorolása
-
+ 
 A duplikáció elkerülése miatt a use case-ek felsorolása a [Design/UML Komponens diagram](https://github.com/sandorjozsef/CAFFEINE/wiki/H%C3%A1zi-feladat-tervez%C3%A9si-f%C3%A1zis#a-felhaszn%C3%A1l%C3%B3k-sz%C3%A1m%C3%A1ra-kilenc-interf%C3%A9szt-ny%C3%BAjt-a-rendszer%C3%BCnk) rész alatt található.
 
 ### Use case diagramok
