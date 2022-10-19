@@ -65,7 +65,7 @@ A rendszer hat komponensből épül fel. Az első komponens az adatbázis, amely
 ![Component Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/downloadFail1.png)
 <p align="center">A CAFF fájl menedzsment rendszer komponens diagramja UMLsec kiterjesztéssel</p>
 
-![Component Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/downloadFail2.png)
+![Component Diagram](https://github.com/sandorjozsef/CAFFEINE/blob/main/Pictures/downloadFail2%20(2).png)
 <p align="center">A CAFF fájl menedzsment rendszer komponens diagramja UMLsec kiterjesztéssel</p>
 
 
